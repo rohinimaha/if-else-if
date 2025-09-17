@@ -1,0 +1,20 @@
+public class Main {  
+    public static void main(String[] args) {  
+        String name = "Rohini";  
+        String rollNo = "0830";  
+
+        if(rollNo.equals ("0820")) {  
+            System.out.println("Name: nx, Roll No: 0820");  
+        } else if(rollNo.equals  ("0830")) {  
+            System.out.println("Name: Rohini, Roll No: 0830");  
+        } else if(rollNo.equals  ("0840")) {  
+            System.out.println("Name: Priya, Roll No: 0840");  
+        } else {  
+            System.out.println("Name: " + name + ", Roll No: " + rollNo);  
+        }  
+    }  
+} 
+ 
+Name: Rohini, Roll No: 0830
+
+=== Code Execution Successful ===
